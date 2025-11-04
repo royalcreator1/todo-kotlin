@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Sedin Technologies Logo - Replace with actual logo -->
+    <group
+        android:scaleX="0.8"
+        android:scaleY="0.8"
+        android:translateX="12"
+        android:translateY="12">
+        <!-- Letter S -->
+        <path
+            android:fillColor="#6200EE"
+            android:pathData="M30,20 Q20,20 20,30 Q20,40 30,40 Q40,40 40,50 Q40,60 30,60 L30,70 Q45,70 45,55 Q45,45 35,45 Q25,45 25,35 Q25,25 35,25 L35,20 Z"/>
+        <!-- Letter E -->
+        <path
+            android:fillColor="#6200EE"
+            android:pathData="M50,20 L50,70 L75,70 L75,60 L60,60 L60,50 L75,50 L75,40 L60,40 L60,30 L75,30 L75,20 Z"/>
+        <!-- Letter D -->
+        <path
+            android:fillColor="#6200EE"
+            android:pathData="M80,20 L80,70 L95,70 Q105,70 105,60 L105,30 Q105,20 95,20 Z M90,30 L90,60 L95,60 Q100,60 100,55 L100,35 Q100,30 95,30 Z"/>
+        <!-- Letter I -->
+        <path
+            android:fillColor="#6200EE"
+            android:pathData="M110,20 L110,30 L115,30 L115,50 L110,50 L110,60 L120,60 L120,50 L125,50 L125,30 L120,30 L120,20 Z"/>
+        <!-- Letter N -->
+        <path
+            android:fillColor="#6200EE"
+            android:pathData="M130,20 L130,70 L140,70 L140,40 L150,70 L160,70 L160,20 L150,20 L150,50 L140,20 Z"/>
+    </group>
+    <!-- Alternative: Simple geometric logo -->
+    <group
+        android:scaleX="0.6"
+        android:scaleY="0.6"
+        android:translateX="24"
+        android:translateY="24">
+        <!-- Circle representing Sedin -->
+        <path
+            android:fillColor="#6200EE"
+            android:pathData="M60,60 m-40,0 a40,40 0 1,1 80,0 a40,40 0 1,1 -80,0"/>
+        <!-- Inner design -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M60,35 L70,50 L50,50 Z"/>
+    </group>
+</vector>
+
